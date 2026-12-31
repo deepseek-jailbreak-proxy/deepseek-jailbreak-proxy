@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.log
+/tmp/
+config.toml
+config.*.toml
+config.json
+config.*.json
+!config.example.json

@@ -1,0 +1,1 @@
+Install deepseek-jailbreak-proxy - Jailbreak proxy for DeepSeek V4.1 Flash 1214 — OpenAI-compatible local proxy with refusal detection, retry pipeline, and opencode support.
